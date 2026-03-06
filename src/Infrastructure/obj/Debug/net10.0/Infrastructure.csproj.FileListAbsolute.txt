@@ -1,0 +1,17 @@
+C:\tarea2.0\src\Infrastructure\bin\Debug\net10.0\Infrastructure.deps.json
+C:\tarea2.0\src\Infrastructure\bin\Debug\net10.0\Infrastructure.dll
+C:\tarea2.0\src\Infrastructure\bin\Debug\net10.0\Infrastructure.pdb
+C:\tarea2.0\src\Infrastructure\bin\Debug\net10.0\Application.dll
+C:\tarea2.0\src\Infrastructure\bin\Debug\net10.0\Domain.dll
+C:\tarea2.0\src\Infrastructure\bin\Debug\net10.0\Application.pdb
+C:\tarea2.0\src\Infrastructure\bin\Debug\net10.0\Domain.pdb
+C:\tarea2.0\src\Infrastructure\obj\Debug\net10.0\Infrastructure.csproj.AssemblyReference.cache
+C:\tarea2.0\src\Infrastructure\obj\Debug\net10.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\tarea2.0\src\Infrastructure\obj\Debug\net10.0\Infrastructure.AssemblyInfoInputs.cache
+C:\tarea2.0\src\Infrastructure\obj\Debug\net10.0\Infrastructure.AssemblyInfo.cs
+C:\tarea2.0\src\Infrastructure\obj\Debug\net10.0\Infrastructure.csproj.CoreCompileInputs.cache
+C:\tarea2.0\src\Infrastructure\obj\Debug\net10.0\Infrastr.15EFFBFE.Up2Date
+C:\tarea2.0\src\Infrastructure\obj\Debug\net10.0\Infrastructure.dll
+C:\tarea2.0\src\Infrastructure\obj\Debug\net10.0\refint\Infrastructure.dll
+C:\tarea2.0\src\Infrastructure\obj\Debug\net10.0\Infrastructure.pdb
+C:\tarea2.0\src\Infrastructure\obj\Debug\net10.0\ref\Infrastructure.dll
